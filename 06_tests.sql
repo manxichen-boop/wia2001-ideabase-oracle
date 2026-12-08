@@ -1,0 +1,103 @@
+-- =============================================================
+-- WIA2001 Group 11 - Ideabase Technologies Sdn Bhd
+-- 06_tests.sql : testing
+--   Part A - each statement MUST FAIL; the expected Oracle error
+--            is written above it. Screenshot the error for the report.
+--   Part B - data-consistency checks; each MUST return 0 rows / 0.
+-- =============================================================
+ALTER SESSION SET NLS_DATE_FORMAT = 'YYYY-MM-DD';
+SET SERVEROUTPUT ON
+
+-- ---------------- Part A : constraint tests ----------------
+
+-- A1. Duplicate primary key                       -> ORA-00001 (PK_CUSTOMER)
+INSERT INTO CUSTOMER (CUST_ID, CUST_NAME, CUST_ADDRESS, CUST_CITY, CUST_PHONE)
+VALUES ('CU001','Duplicate Co','x','KL','03-0000000');
+
+-- A2. Duplicate UNIQUE value (same IC number)     -> ORA-00001 (UQ_STAFF_IC)
+INSERT INTO STAFF VALUES ('ST099','T01',NULL,'Test Person','900817-14-5022','SALES',NULL,'test@ideabase.my',DATE '2026-01-01',3000);
+
+-- A3. Foreign key to a customer that does not exist -> ORA-02291 (FK_ORDER_CUST)
+INSERT INTO SALES_ORDER VALUES ('SO0099','CU999','ST002',NULL,DATE '2026-12-01','OPEN');
+
+-- A4. Delete a parent that still has children     -> ORA-02292 (child rows exist, e.g. FK_TICKET_CUST)
+DELETE FROM CUSTOMER WHERE CUST_ID = 'CU001';
+
+-- A5. CHECK: invalid status value                 -> ORA-02290 (CK_TICKET_STATUS)
+UPDATE SUPPORT_TICKET SET TICKET_STATUS = 'DONE' WHERE TICKET_ID = 'TK00001';
+
+-- A6. CHECK: negative price                       -> ORA-02290 (CK_PRODUCT_PRICE)
+UPDATE PRODUCT SET UNIT_PRICE = -10 WHERE PRODUCT_ID = 'PR001';
+
+-- A7. CHECK: discount above 50%                   -> ORA-02290 (CK_QLINE_DISC)
+INSERT INTO QUOTATION_LINE VALUES ('QT0010','PR001',1,1850,60);
+
+-- A8. CHECK across columns: expiry before start   -> ORA-02290 (CK_LIC_DATES)
+INSERT INTO LICENCE VALUES ('LC0099','SO0002','PR008','TEST-KEY-0099',1,DATE '2026-05-01',DATE '2026-04-01','ACTIVE');
+
+-- A9. NOT NULL                                    -> ORA-01400
+INSERT INTO PRODUCT (PRODUCT_ID, CATEGORY, UNIT_PRICE) VALUES ('PR099','HARDWARE',100);
+
+-- A10. One quotation can only become one order    -> ORA-00001 (UQ_ORDER_QUOTE)
+INSERT INTO SALES_ORDER VALUES ('SO0098','CU001','ST002','QT0001',DATE '2026-12-01','OPEN');
+
+-- A11. Same technician assigned twice to a ticket -> ORA-00001 (PK_TICKET_ASSIGNMENT)
+INSERT INTO TICKET_ASSIGNMENT VALUES ('TK00001','ST004',DATE '2026-03-12',1);
+
+-- A12. Stock cannot go below zero                 -> ORA-02290 (CK_PRODUCT_STOCK)
+UPDATE PRODUCT SET STOCK_QTY = STOCK_QTY - 100 WHERE PRODUCT_ID = 'PR013';
+
+ROLLBACK;
+
+-- ---------------- Part B : consistency checks (expect 0) ----------------
+
+-- B1. No invoice is over-paid
+SELECT COUNT(*) AS B1_OVERPAID_INVOICES FROM V_INVOICE_SUMMARY WHERE BALANCE < 0;
+
+-- B2. Every sold hardware unit belongs to an order that has that product on it
+SELECT COUNT(*) AS B2_UNIT_NOT_ON_ORDER
+FROM   PRODUCT_UNIT u
+WHERE  u.ORDER_ID IS NOT NULL
+AND    NOT EXISTS (SELECT 1 FROM ORDER_LINE ol
+                   WHERE ol.ORDER_ID = u.ORDER_ID AND ol.PRODUCT_ID = u.PRODUCT_ID);
+
+-- B3. Licences only point to LICENCE-category products
+SELECT COUNT(*) AS B3_LICENCE_WRONG_CATEGORY
+FROM   LICENCE l JOIN PRODUCT p ON p.PRODUCT_ID = l.PRODUCT_ID
+WHERE  p.CATEGORY <> 'LICENCE';
+
+-- B4. A ticket's contact person works for the same customer as the ticket
+SELECT COUNT(*) AS B4_CONTACT_WRONG_CUSTOMER
+FROM   SUPPORT_TICKET t JOIN CONTACT_PERSON cp ON cp.CONTACT_ID = t.CONTACT_ID
+WHERE  cp.CUST_ID <> t.CUST_ID;
+
+-- B5. A ticket under a contract uses a contract of the same customer
+SELECT COUNT(*) AS B5_CONTRACT_WRONG_CUSTOMER
+FROM   SUPPORT_TICKET t JOIN CONTRACT ct ON ct.CONTRACT_ID = t.CONTRACT_ID
+WHERE  ct.CUST_ID <> t.CUST_ID;
+
+-- B6. Closed/resolved tickets have a closing time, open ones do not
+SELECT COUNT(*) AS B6_BAD_CLOSED_AT
+FROM   SUPPORT_TICKET
+WHERE  (TICKET_STATUS IN ('RESOLVED','CLOSED') AND CLOSED_AT IS NULL)
+   OR  (TICKET_STATUS IN ('OPEN','IN_PROGRESS') AND CLOSED_AT IS NOT NULL);
+
+-- B7. Row counts per table (for the report)
+SELECT 'CUSTOMER' AS TABLE_NAME, COUNT(*) AS ROWS_ FROM CUSTOMER UNION ALL
+SELECT 'CONTACT_PERSON', COUNT(*) FROM CONTACT_PERSON UNION ALL
+SELECT 'TEAM', COUNT(*) FROM TEAM UNION ALL
+SELECT 'STAFF', COUNT(*) FROM STAFF UNION ALL
+SELECT 'SUPPLIER', COUNT(*) FROM SUPPLIER UNION ALL
+SELECT 'PRODUCT', COUNT(*) FROM PRODUCT UNION ALL
+SELECT 'QUOTATION', COUNT(*) FROM QUOTATION UNION ALL
+SELECT 'QUOTATION_LINE', COUNT(*) FROM QUOTATION_LINE UNION ALL
+SELECT 'SALES_ORDER', COUNT(*) FROM SALES_ORDER UNION ALL
+SELECT 'ORDER_LINE', COUNT(*) FROM ORDER_LINE UNION ALL
+SELECT 'PRODUCT_UNIT', COUNT(*) FROM PRODUCT_UNIT UNION ALL
+SELECT 'LICENCE', COUNT(*) FROM LICENCE UNION ALL
+SELECT 'INVOICE', COUNT(*) FROM INVOICE UNION ALL
+SELECT 'PAYMENT', COUNT(*) FROM PAYMENT UNION ALL
+SELECT 'CONTRACT', COUNT(*) FROM CONTRACT UNION ALL
+SELECT 'CONTRACT_ASSIGNMENT', COUNT(*) FROM CONTRACT_ASSIGNMENT UNION ALL
+SELECT 'SUPPORT_TICKET', COUNT(*) FROM SUPPORT_TICKET UNION ALL
+SELECT 'TICKET_ASSIGNMENT', COUNT(*) FROM TICKET_ASSIGNMENT;

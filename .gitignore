@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Archives
+*.zip
+
+# Local run outputs (sample_output.txt is kept on purpose)
+my_run_output*.txt
+*.log
+*.lst

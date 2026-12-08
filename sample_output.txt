@@ -1,0 +1,626 @@
+
+PL/SQL procedure successfully completed.
+
+
+PL/SQL procedure successfully completed.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table created.
+
+
+Table altered.
+
+
+Table altered.
+
+
+Table altered.
+
+
+Index created.
+
+
+Index created.
+
+
+Index created.
+
+
+View created.
+
+
+CUST_NAME									 ORDER_I ORDER_DATE PRODUCT_NAME								     CATEGORY	    QUANTITY SOLD_PRICE LINE_TOTAL
+-------------------------------------------------------------------------------- ------- ---------- -------------------------------------------------------------------------------- ------------ ---------- ---------- ----------
+Maju Logistik Sdn Bhd								 SO0001  2026-02-10 Network Installation (per site)						     SERVICE		   1	   2500       2500
+Maju Logistik Sdn Bhd								 SO0001  2026-02-10 Ruckus ICX 7150 24-port Switch						     HARDWARE		   1	   4200       4200
+Maju Logistik Sdn Bhd								 SO0001  2026-02-10 Ruckus R550 Wi-Fi 6 Access Point						     HARDWARE		   4	 1757.5       7030
+Maju Logistik Sdn Bhd								 SO0007  2026-10-03 Huawei S5735 24-port Switch 						     HARDWARE		   1	   3135       3135
+Maju Logistik Sdn Bhd								 SO0007  2026-10-03 Ruckus R550 Wi-Fi 6 Access Point						     HARDWARE		   2	   1850       3700
+
+SERIAL_NO	     PRODUCT_NAME								      CUST_NAME 								       WARRANTY_E WARRANTY_STATUS  TICKET_ OPENED_AT  TICKET_STATU
+-------------------- -------------------------------------------------------------------------------- -------------------------------------------------------------------------------- ---------- ---------------- ------- ---------- ------------
+PROBLEM_DESC
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+RK-R550-0001	     Ruckus R550 Wi-Fi 6 Access Point						      Maju Logistik Sdn Bhd							       2027-02-15 UNDER WARRANTY
+
+
+RK-R550-0002	     Ruckus R550 Wi-Fi 6 Access Point						      Maju Logistik Sdn Bhd							       2027-02-15 UNDER WARRANTY   TK00001 2026-03-12 CLOSED
+Wi-Fi drops in warehouse zone B
+
+RK-R550-0003	     Ruckus R550 Wi-Fi 6 Access Point						      Maju Logistik Sdn Bhd							       2027-02-15 UNDER WARRANTY
+
+
+RK-R550-0004	     Ruckus R550 Wi-Fi 6 Access Point						      Maju Logistik Sdn Bhd							       2027-02-15 UNDER WARRANTY
+
+
+RK-R550-0005	     Ruckus R550 Wi-Fi 6 Access Point						      Maju Logistik Sdn Bhd							       2027-10-08 UNDER WARRANTY   TK00013 2026-11-18 IN_PROGRESS
+AP LED blinking red, suspected hardware fault
+
+RK-R550-0006	     Ruckus R550 Wi-Fi 6 Access Point						      Maju Logistik Sdn Bhd							       2027-10-08 UNDER WARRANTY
+
+
+RK-R550-0007	     Ruckus R550 Wi-Fi 6 Access Point																		  IN STOCK
+
+
+RK-R550-0008	     Ruckus R550 Wi-Fi 6 Access Point																		  IN STOCK
+
+
+
+PRODUC PRODUCT_NAME									SUPPLIER						     CATEGORY	  UNIT_PRICE  STOCK_QTY
+------ -------------------------------------------------------------------------------- ------------------------------------------------------------ ------------ ---------- ----------
+PR014  Peplink MAX BR1 Pro 5G Router							Peplink 						     HARDWARE		4800	      3
+PR003  Peplink Balance 20X SD-WAN Router						Peplink 						     HARDWARE		2600	      8
+PR001  Ruckus R550 Wi-Fi 6 Access Point 						Ruckus Networks 					     HARDWARE		1850	     15
+PR007  Huawei AirEngine 5761 Access Point						Huawei Technologies					     HARDWARE		1600	     10
+PR006  MikroTik hEX S Router								MikroTik						     HARDWARE		 450	     20
+
+STAFF_ STAFF_NAME						    STAFF_ROLE		 TEAM_NAME				  SUPERVISOR
+------ ------------------------------------------------------------ -------------------- ---------------------------------------- ------------------------------------------------------------
+ST012  Kavitha Ramasamy 					    ENGINEER		 Facilities				  Tan Chee Keong
+ST006  Rajesh Kumar						    TECHNICIAN		 Facilities				  Tan Chee Keong
+ST007  Wong Kar Hoe						    TECHNICIAN		 Facilities				  Tan Chee Keong
+ST005  Nurul Aina Kamal 					    ENGINEER		 Infrastructure 			  Tan Chee Keong
+ST004  Tan Chee Keong						    ENGINEER		 Infrastructure 			  Ahmad Razali
+ST011  Arif Hakim Zainal					    TECHNICIAN		 Infrastructure 			  Tan Chee Keong
+ST008  Siti Hajar Yusof 					    ENGINEER		 Lab					  Tan Chee Keong
+ST009  Muhammad Irfan						    TECHNICIAN		 Lab					  Siti Hajar Yusof
+ST010  Chong Mei Yee						    ADMIN		 Sales and Admin			  Ahmad Razali
+ST001  Ahmad Razali						    MANAGER		 Sales and Admin			  -
+ST002  Lim Wei Ling						    SALES		 Sales and Admin			  Ahmad Razali
+ST003  Priya Nair						    SALES		 Sales and Admin			  Ahmad Razali
+
+LICENCE PRODUCT_NAME									      SEATS CUST_NAME									     CONTACT_NAME
+------- -------------------------------------------------------------------------------- ---------- -------------------------------------------------------------------------------- ------------------------------------------------------------
+CONTACT_PHONE	EXPIRY_DAT  DAYS_LEFT
+--------------- ---------- ----------
+LC0007	WatchGuard Total Security Suite (1 yr)							  1 Cahaya Law Chambers 							     Kumar Selvam
+012-6677889	2026-12-16	   10
+
+LC0006	ESET PROTECT Entry (1 yr, per seat)							 15 Cahaya Law Chambers 							     Kumar Selvam
+012-6677889	2026-12-31	   25
+
+
+SERIAL_NO	     PRODUCT_NAME								      CUST_NAME 								       WARRANTY_E  DAYS_LEFT
+-------------------- -------------------------------------------------------------------------------- -------------------------------------------------------------------------------- ---------- ----------
+RK-ICX-0001	     Ruckus ICX 7150 24-port Switch						      Maju Logistik Sdn Bhd							       2027-02-15	  71
+RK-R550-0001	     Ruckus R550 Wi-Fi 6 Access Point						      Maju Logistik Sdn Bhd							       2027-02-15	  71
+RK-R550-0002	     Ruckus R550 Wi-Fi 6 Access Point						      Maju Logistik Sdn Bhd							       2027-02-15	  71
+RK-R550-0003	     Ruckus R550 Wi-Fi 6 Access Point						      Maju Logistik Sdn Bhd							       2027-02-15	  71
+RK-R550-0004	     Ruckus R550 Wi-Fi 6 Access Point						      Maju Logistik Sdn Bhd							       2027-02-15	  71
+WG-T45-0001	     WatchGuard Firebox T45 Firewall						      Seri Medik Klinik Group							       2027-03-10	  94
+
+TICKET_ CUST_NAME									 TEAM_NAME				  PRIORI TICKET_STATU HOURS_OPEN
+------- -------------------------------------------------------------------------------- ---------------------------------------- ------ ------------ ----------
+ASSIGNED_TO
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+TK00014 Bintang Retail Sdn Bhd								 Facilities				  URGENT OPEN		     197
+Rajesh Kumar
+
+TK00012 Kota Hartanah Bhd								 Infrastructure 			  HIGH	 IN_PROGRESS	     758
+Nurul Aina Kamal, Tan Chee Keong
+
+TK00013 Maju Logistik Sdn Bhd								 Lab					  MEDIUM IN_PROGRESS	     447
+Muhammad Irfan
+
+TK00015 Pantai Food Industries								 Infrastructure 			  LOW	 OPEN		     134
+(unassigned)
+
+
+TICKET_ CUST_I PRIORI OPENED_AT
+------- ------ ------ ----------
+PROBLEM_DESC
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+TK00015 CU006  LOW    2026-12-01
+Request site survey for Wi-Fi upgrade
+
+
+STAFF_NAME						     STAFF_ROLE 	  CUST_NAME									   CONTRA ASSIGN_ROLE			 ASSIGN_STA MONTHS_ON_SITE
+------------------------------------------------------------ -------------------- -------------------------------------------------------------------------------- ------ ------------------------------ ---------- --------------
+Arif Hakim Zainal					     TECHNICIAN 	  Kota Hartanah Bhd								   CT006  On-site IT Support		 2026-07-01	       5.2
+Nurul Aina Kamal					     ENGINEER		  Kota Hartanah Bhd								   CT006  Network Engineer		 2026-07-01	       5.2
+Muhammad Irfan						     TECHNICIAN 	  Seri Medik Klinik Group							   CT002  On-site IT Support		 2026-01-01	      11.2
+
+SALES_M     ORDERS REVENUE_RM
+------- ---------- ----------
+2026-02 	 1	13730
+2026-03 	 1     7537.5
+2026-04 	 1	13770
+2026-05 	 1	 6540
+2026-07 	 1	 4880
+2026-08 	 1	 6300
+2026-10 	 1	 6835
+2026-11 	 2	 9550
+
+CATEGORY     SUPPLIER							  UNITS_SOLD REVENUE_RM
+------------ ------------------------------------------------------------ ---------- ----------
+HARDWARE     Huawei Technologies						  10	  17055
+HARDWARE     MikroTik								   7	   3150
+HARDWARE     Peplink								   2	   4940
+HARDWARE     Ruckus Networks							   7	  14930
+HARDWARE     WatchGuard Technologies						   2	   7800
+HARDWARE     -- subtotal --							  28	  47875
+LICENCE      ESET								  90	 8312.5
+LICENCE      Peplink								   2	   1600
+LICENCE      WatchGuard Technologies						   3	   4500
+LICENCE      -- subtotal --							  95	14412.5
+SERVICE      Ideabase (service) 						  29	  10730
+SERVICE      -- subtotal --							  29	  10730
+== ALL ==    -- subtotal --							 152	73017.5
+
+PRODUCT_NAME									      UNITS REVENUE_RM
+-------------------------------------------------------------------------------- ---------- ----------
+Huawei AirEngine 5761 Access Point							  9	 13920
+Ruckus R550 Wi-Fi 6 Access Point							  6	 10730
+ESET PROTECT Entry (1 yr, per seat)							 90	8312.5
+WatchGuard Firebox T45 Firewall 							  2	  7800
+Network Installation (per site) 							  3	  7250
+
+STAFF_NAME							 QUOTES   ACCEPTED CONVERSION_PCT REVENUE_RM
+------------------------------------------------------------ ---------- ---------- -------------- ----------
+Lim Wei Ling							      5 	 4	       80      44015
+Priya Nair							      5 	 3	       60    29002.5
+
+STAFF_NAME						     STAFF_ROLE 	  TEAM_NAME				      TICKETS TOTAL_HOURS AVG_HOURS_PER_TICKET
+------------------------------------------------------------ -------------------- ---------------------------------------- ---------- ----------- --------------------
+Tan Chee Keong						     ENGINEER		  Infrastructure				    3	     14.5		   4.8
+Nurul Aina Kamal					     ENGINEER		  Infrastructure				    4	     14.5		   3.6
+Muhammad Irfan						     TECHNICIAN 	  Lab						    3	       13		   4.3
+Arif Hakim Zainal					     TECHNICIAN 	  Infrastructure				    3		9		     3
+
+INVOICE CUST_NAME									 DUE_DATE   TOTAL_AMOUNT PAID_AMOUNT	BALANCE DAYS_OVERDUE STATUS
+------- -------------------------------------------------------------------------------- ---------- ------------ ----------- ---------- ------------ -----------
+IV0005	Kota Hartanah Bhd								 2026-09-08	    4880	2000	   2880 	  89 OVERDUE
+IV0007	Maju Logistik Sdn Bhd								 2026-11-04	    6835	3000	   3835 	  32 OVERDUE
+IV0008	Bintang Retail Sdn Bhd								 2026-12-22	    4750	   0	   4750 	   0 NOT DUE YET
+
+TEAM_NAME				 PRIORI CLOSED_TICKETS AVG_HOURS_TO_CLOSE
+---------------------------------------- ------ -------------- ------------------
+Facilities				 MEDIUM 	     3		     23.5
+Facilities				 LOW		     1		       23
+Infrastructure				 MEDIUM 	     1		       21
+Infrastructure				 HIGH		     2		     17.1
+Infrastructure				 LOW		     1		      6.8
+Infrastructure				 URGENT 	     1			6
+Lab					 MEDIUM 	     1		      174
+Lab					 HIGH		     1		    128.3
+
+CONTRACT_TYP ACTIVE_CONTRACTS MONTHLY_REVENUE_RM YEARLY_VALUE_RM
+------------ ---------------- ------------------ ---------------
+MAINTENANCE		    3		    2700	   32400
+OUTSOURCING		    2		   17700	  212400
+
+CUST_NAME									 TOTAL_SPENT_RM
+-------------------------------------------------------------------------------- --------------
+Maju Logistik Sdn Bhd									  20565
+Tanjung Edu Centre									  13770
+
+PRODUC PRODUCT_NAME									CATEGORY      STOCK_QTY
+------ -------------------------------------------------------------------------------- ------------ ----------
+PR014  Peplink MAX BR1 Pro 5G Router							HARDWARE	      3
+
+CUST_I CUST_NAME									REG_DATE
+------ -------------------------------------------------------------------------------- ----------
+CU010  Delta Engineering Works								2026-11-30
+
+CUST_NAME									 REASON
+-------------------------------------------------------------------------------- -------------------------------
+Bintang Retail Sdn Bhd								 Has an open ticket
+Ihsan Accounting Firm								 Has active maintenance contract
+Kota Hartanah Bhd								 Has an open ticket
+Maju Logistik Sdn Bhd								 Has active maintenance contract
+Maju Logistik Sdn Bhd								 Has an open ticket
+Pantai Food Industries								 Has an open ticket
+Tanjung Edu Centre								 Has active maintenance contract
+
+CUST_NAME									 ORDER_I ORDER_DATE ORDER_TOTAL
+-------------------------------------------------------------------------------- ------- ---------- -----------
+Tanjung Edu Centre								 SO0003  2026-04-18	  13770
+Maju Logistik Sdn Bhd								 SO0001  2026-02-10	  13730
+Seri Medik Klinik Group 							 SO0002  2026-03-05	 7537.5
+Gemilang Hotel KL								 SO0004  2026-05-22	   6540
+Ihsan Accounting Firm								 SO0006  2026-08-14	   6300
+Kota Hartanah Bhd								 SO0005  2026-07-08	   4880
+Pantai Food Industries								 SO0009  2026-11-28	   4800
+Bintang Retail Sdn Bhd								 SO0008  2026-11-20	   4750
+Cahaya Law Chambers								 SO0010  2025-12-20	   2925
+
+Session altered.
+
+
+QUOTE_I CUST_I QUOTE_STAT
+------- ------ ----------
+QT0009	CU009  PENDING
+
+1 row selected.
+
+
+1 row updated.
+
+
+1 row created.
+
+
+2 rows created.
+
+
+QUOTE_I QUOTE_STAT ORDER_I PRODUC   QUANTITY SOLD_PRICE
+------- ---------- ------- ------ ---------- ----------
+QT0009	ACCEPTED   SO0012  PR001	   3	   1850
+QT0009	ACCEPTED   SO0012  PR002	   1	   4200
+
+2 rows selected.
+
+
+PRODUC PRODUCT_NAME									 STOCK_QTY
+------ -------------------------------------------------------------------------------- ----------
+PR006  MikroTik hEX S Router									20
+PR010  Network Installation (per site)								 0
+
+2 rows selected.
+
+
+1 row updated.
+
+
+1 row updated.
+
+
+PRODUC PRODUCT_NAME									 STOCK_QTY
+------ -------------------------------------------------------------------------------- ----------
+PR006  MikroTik hEX S Router									15
+PR010  Network Installation (per site)								 0
+
+2 rows selected.
+
+
+PRODUC PRODUCT_NAME									UNIT_PRICE
+------ -------------------------------------------------------------------------------- ----------
+PR001  Ruckus R550 Wi-Fi 6 Access Point 						      1850
+PR002  Ruckus ICX 7150 24-port Switch							      4200
+
+2 rows selected.
+
+
+2 rows updated.
+
+
+PRODUC PRODUCT_NAME									UNIT_PRICE
+------ -------------------------------------------------------------------------------- ----------
+PR001  Ruckus R550 Wi-Fi 6 Access Point 						    1942.5
+PR002  Ruckus ICX 7150 24-port Switch							      4410
+
+2 rows selected.
+
+
+TICKET_ STAFF_ ASSIGNED_D HOURS_SPENT
+------- ------ ---------- -----------
+TK00014 ST006  2026-11-28	    0
+
+1 row selected.
+
+
+1 row deleted.
+
+
+1 row created.
+
+
+1 row created.
+
+
+TICKET_ STAFF_ ASSIGNED_D HOURS_SPENT
+------- ------ ---------- -----------
+TK00014 ST007  2026-12-06	  2.5
+TK00014 ST012  2026-12-06	    1
+
+2 rows selected.
+
+
+1 row updated.
+
+
+TICKET_ TICKET_STATU OPENED_AT	CLOSED_AT
+------- ------------ ---------- ----------
+TK00014 RESOLVED     2026-11-28 2026-12-06
+
+1 row selected.
+
+
+LICENCE EXPIRY_DAT LIC_STATUS
+------- ---------- ----------
+LC0008	2026-03-05 EXPIRED
+LC0007	2026-12-16 ACTIVE
+LC0006	2026-12-31 ACTIVE
+LC0001	2027-03-10 ACTIVE
+LC0002	2027-03-10 ACTIVE
+LC0003	2027-06-01 ACTIVE
+LC0004	2027-07-15 ACTIVE
+LC0005	2027-08-20 ACTIVE
+
+8 rows selected.
+
+
+0 rows updated.
+
+
+LICENCE EXPIRY_DAT LIC_STATUS
+------- ---------- ----------
+LC0008	2026-03-05 EXPIRED
+LC0007	2026-12-16 ACTIVE
+LC0006	2026-12-31 ACTIVE
+LC0001	2027-03-10 ACTIVE
+LC0002	2027-03-10 ACTIVE
+LC0003	2027-06-01 ACTIVE
+LC0004	2027-07-15 ACTIVE
+LC0005	2027-08-20 ACTIVE
+
+8 rows selected.
+
+
+QT0003_LINES
+------------
+	   1
+
+1 row selected.
+
+
+1 row deleted.
+
+
+QT0003_LINES
+------------
+	   0
+
+1 row selected.
+
+
+INVOICE TOTAL_AMOUNT PAID_AMOUNT    BALANCE
+------- ------------ ----------- ----------
+IV0007		6835	    3000       3835
+
+1 row selected.
+
+
+1 row created.
+
+
+INVOICE TOTAL_AMOUNT PAID_AMOUNT    BALANCE
+------- ------------ ----------- ----------
+IV0007		6835	    6835	  0
+
+1 row selected.
+
+
+Commit complete.
+
+
+Session altered.
+
+INSERT INTO CUSTOMER (CUST_ID, CUST_NAME, CUST_ADDRESS, CUST_CITY, CUST_PHONE)
+*
+ERROR at line 1:
+ORA-00001: unique constraint (IDEABASE.PK_CUSTOMER) violated on table IDEABASE.CUSTOMER columns (CUST_ID)
+ORA-03301: (ORA-00001 details) row with column values (CUST_ID:'CU001') already exists
+Help: https://docs.oracle.com/error-help/db/ora-00001/
+
+
+INSERT INTO STAFF VALUES ('ST099','T01',NULL,'Test Person','900817-14-5022','SALES',NULL,'test@ideabase.my',DATE '2026-01-01',3000)
+*
+ERROR at line 1:
+ORA-00001: unique constraint (IDEABASE.UQ_STAFF_IC) violated on table IDEABASE.STAFF columns (IC_NO)
+ORA-03301: (ORA-00001 details) row with column values (IC_NO:'900817-14-5022') already exists
+Help: https://docs.oracle.com/error-help/db/ora-00001/
+
+
+INSERT INTO SALES_ORDER VALUES ('SO0099','CU999','ST002',NULL,DATE '2026-12-01','OPEN')
+*
+ERROR at line 1:
+ORA-02291: integrity constraint (IDEABASE.FK_ORDER_CUST) violated - parent key not found
+Help: https://docs.oracle.com/error-help/db/ora-02291/
+
+
+DELETE FROM CUSTOMER WHERE CUST_ID = 'CU001'
+*
+ERROR at line 1:
+ORA-02292: integrity constraint (IDEABASE.FK_TICKET_CUST) violated - child record found
+Help: https://docs.oracle.com/error-help/db/ora-02292/
+
+
+UPDATE SUPPORT_TICKET SET TICKET_STATUS = 'DONE' WHERE TICKET_ID = 'TK00001'
+*
+ERROR at line 1:
+ORA-02290: check constraint (IDEABASE.CK_TICKET_STATUS) violated
+Help: https://docs.oracle.com/error-help/db/ora-02290/
+
+
+UPDATE PRODUCT SET UNIT_PRICE = -10 WHERE PRODUCT_ID = 'PR001'
+*
+ERROR at line 1:
+ORA-02290: check constraint (IDEABASE.CK_PRODUCT_PRICE) violated
+Help: https://docs.oracle.com/error-help/db/ora-02290/
+
+
+INSERT INTO QUOTATION_LINE VALUES ('QT0010','PR001',1,1850,60)
+*
+ERROR at line 1:
+ORA-02290: check constraint (IDEABASE.CK_QLINE_DISC) violated
+Help: https://docs.oracle.com/error-help/db/ora-02290/
+
+
+INSERT INTO LICENCE VALUES ('LC0099','SO0002','PR008','TEST-KEY-0099',1,DATE '2026-05-01',DATE '2026-04-01','ACTIVE')
+*
+ERROR at line 1:
+ORA-02290: check constraint (IDEABASE.CK_LIC_DATES) violated
+Help: https://docs.oracle.com/error-help/db/ora-02290/
+
+
+INSERT INTO PRODUCT (PRODUCT_ID, CATEGORY, UNIT_PRICE) VALUES ('PR099','HARDWARE',100)
+*
+ERROR at line 1:
+ORA-01400: cannot insert NULL into ("IDEABASE"."PRODUCT"."PRODUCT_NAME")
+Help: https://docs.oracle.com/error-help/db/ora-01400/
+
+
+INSERT INTO SALES_ORDER VALUES ('SO0098','CU001','ST002','QT0001',DATE '2026-12-01','OPEN')
+*
+ERROR at line 1:
+ORA-00001: unique constraint (IDEABASE.UQ_ORDER_QUOTE) violated on table IDEABASE.SALES_ORDER columns (QUOTE_ID)
+ORA-03301: (ORA-00001 details) row with column values (QUOTE_ID:'QT0001') already exists
+Help: https://docs.oracle.com/error-help/db/ora-00001/
+
+
+INSERT INTO TICKET_ASSIGNMENT VALUES ('TK00001','ST004',DATE '2026-03-12',1)
+*
+ERROR at line 1:
+ORA-00001: unique constraint (IDEABASE.PK_TICKET_ASSIGNMENT) violated on table IDEABASE.TICKET_ASSIGNMENT columns (TICKET_ID, STAFF_ID)
+ORA-03301: (ORA-00001 details) row with column values (TICKET_ID:'TK00001', STAFF_ID:'ST004') already exists
+Help: https://docs.oracle.com/error-help/db/ora-00001/
+
+
+UPDATE PRODUCT SET STOCK_QTY = STOCK_QTY - 100 WHERE PRODUCT_ID = 'PR013'
+*
+ERROR at line 1:
+ORA-02290: check constraint (IDEABASE.CK_PRODUCT_STOCK) violated
+Help: https://docs.oracle.com/error-help/db/ora-02290/
+
+
+
+Rollback complete.
+
+
+B1_OVERPAID_INVOICES
+--------------------
+		   0
+
+1 row selected.
+
+
+B2_UNIT_NOT_ON_ORDER
+--------------------
+		   0
+
+1 row selected.
+
+
+B3_LICENCE_WRONG_CATEGORY
+-------------------------
+			0
+
+1 row selected.
+
+
+B4_CONTACT_WRONG_CUSTOMER
+-------------------------
+			0
+
+1 row selected.
+
+
+B5_CONTRACT_WRONG_CUSTOMER
+--------------------------
+			 0
+
+1 row selected.
+
+
+B6_BAD_CLOSED_AT
+----------------
+	       0
+
+1 row selected.
+
+
+TABLE_NAME		 ROWS_
+------------------- ----------
+CUSTOMER		    10
+CONTACT_PERSON		    12
+TEAM			     4
+STAFF			    12
+SUPPLIER		     6
+PRODUCT 		    14
+QUOTATION		     9
+QUOTATION_LINE		    21
+SALES_ORDER		    12
+ORDER_LINE		    26
+PRODUCT_UNIT		    24
+LICENCE 		     8
+INVOICE 		    10
+PAYMENT 		    11
+CONTRACT		     7
+CONTRACT_ASSIGNMENT	     9
+SUPPORT_TICKET		    15
+TICKET_ASSIGNMENT	    22
+
+18 rows selected.
+
